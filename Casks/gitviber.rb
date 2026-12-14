@@ -1,9 +1,9 @@
 cask "gitviber" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.33"
-  sha256 arm:   "efc0f4a980cc3ba273f5d1b81709cb1d0f1a22ac924fa1fedc1538d4b54de646",
-         intel: "1ca39dd378862ae8be7d864d6bd03ce47221f779e3d34d888027ec22f415e9d5"
+  version "0.1.34"
+  sha256 arm:   "7af6e3b04e40c4653087db967fdaebd4af8ef1b7275c994faed15a5d3d422717",
+         intel: "716027ace0b409178e6678913c11e9ce93f7b49ea96da2dad76500f6681ed25f"
 
   url "https://github.com/emircan-sahin/gitviber/releases/download/v#{version}/GitViber_#{version}_#{arch}.dmg"
   name "GitViber"
